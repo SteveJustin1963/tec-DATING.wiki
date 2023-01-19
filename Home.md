@@ -41,3 +41,16 @@ The robot voice squawks again; "do you wish to proceed?". without hesitating you
 - https://en.wikipedia.org/wiki/Drake_equation
 - https://www.youtube.com/watch?v=NDiPY6CIQcU&ab_channel=Animated
 - https://www.imdb.com/title/tt3712472/
+
+
+ 
+
+![image](https://user-images.githubusercontent.com/58069246/213341963-5f05309f-9451-4747-a8de-d365a78741eb.png)
+
+![image](https://user-images.githubusercontent.com/58069246/213342016-6965a213-60f1-419a-9ddd-5a0467872adf.png)
+
+![image](https://user-images.githubusercontent.com/58069246/213342080-50ca2406-1169-473d-aefc-c12973819d8a.png)
+
+![image](https://user-images.githubusercontent.com/58069246/213342132-88fb455e-55e0-4282-bbfa-acea2908d427.png)
+
+![image](https://user-images.githubusercontent.com/58069246/213342207-b1b0addd-e2ca-4f0e-b606-051906b78634.png)
