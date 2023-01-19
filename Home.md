@@ -44,10 +44,7 @@ The robot voice squawks again; "do you wish to proceed?". without hesitating you
 
 
  
-
-![image](https://user-images.githubusercontent.com/58069246/213341963-5f05309f-9451-4747-a8de-d365a78741eb.png)
-
-![image](https://user-images.githubusercontent.com/58069246/213342016-6965a213-60f1-419a-9ddd-5a0467872adf.png)
+ 
 
 ![image](https://user-images.githubusercontent.com/58069246/213342080-50ca2406-1169-473d-aefc-c12973819d8a.png)
 
